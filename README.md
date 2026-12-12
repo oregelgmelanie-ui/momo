@@ -1,6 +1,6 @@
 # momo
 matcha cafe 
-MOMOS MATCHA 🍵
+MOMOS MATCHA
 
 Nombre: Melanie Oregel
 
