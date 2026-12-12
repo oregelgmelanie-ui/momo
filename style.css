@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf7;
+    color: #62544e;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #f7dfe5;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    color: #54744e;
+    font-size: 45px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #80666c;
+}
+
+/* NAVEGACION */
+
+nav {
+    background-color: #54744e;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f7dfe5;
+}
+
+/* PAGINA PRINCIPAL */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 65px 10%;
+    background-color: #fff3f2;
+}
+
+.texto-inicio {
+    max-width: 450px;
+}
+
+.texto-inicio h2 {
+    color: #54744e;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.texto-inicio p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.inicio img {
+    width: 45%;
+    max-width: 420px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background-color: #d997ad;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #54744e;
+    transform: translateY(-3px);
+}
+
+/* NOSOTROS */
+
+.nosotros {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.nosotros h2,
+.galeria h2,
+.contacto h2 {
+    color: #54744e;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.nosotros p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+.nosotros img {
+    width: 70%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* GALERIA */
+
+.galeria {
+    background-color: #f7e8e9;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.fotos img {
+    width: 280px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.04);
+}
+
+/* CONTACTO */
+
+.contacto {
+    text-align: center;
+    padding: 60px 20px;
+    line-height: 2;
+}
+
+/* DISEÑO DEL MENU */
+
+.menu {
+    background-color: #fff3f2;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu h2 {
+    color: #54744e;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.menu > p {
+    color: #80666c;
+    margin-bottom: 30px;
+}
+
+/* PRODUCTOS */
+
+.productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+.producto {
+    background-color: white;
+    width: 230px;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #ead9dc;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px #dfc3ca;
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.producto h3 {
+    color: #54744e;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.producto p {
+    color: #80666c;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* PRECIOS */
+
+.producto .precio {
+    color: #d17e9a;
+    font-size: 21px;
+    margin-top: 12px;
+}
+
+/* BOTON DEL MENU */
+
+.menu .boton {
+    background-color: #54744e;
+    margin-top: 25px;
+}
+
+.menu .boton:hover {
+    background-color: #d997ad;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #54744e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 700px) {
+
+    .inicio {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .texto-inicio h2 {
+        font-size: 30px;
+    }
+
+    .inicio img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .nosotros img {
+        width: 100%;
+        height: 230px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .fotos img {
+        width: 90%;
+    }
+
+    .producto {
+        width: 85%;
+    }
+
+    .menu h2 {
+        font-size: 27px;
+    }
+    .barra-superior {
+    background-color: #e9e2d5;
+    color: #526b4b;
+    padding: 10px 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.separador {
+    color: #c58b91;
+}
+@media (max-width: 700px) {
+    .barra-superior {
+        gap: 8px;
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 10px 5px;
+    }
+}
+}
